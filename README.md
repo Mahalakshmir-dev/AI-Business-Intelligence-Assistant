@@ -55,6 +55,11 @@ pip install -r requirements.txt
 ```bash
 python -m streamlit run app.py
 ```
+## Internship Task
+
+- Task ID: AI-DS-004
+- Student Code: DAS016009
+- Domain: Data Science & Analytics
 
 ## Conclusion
 
