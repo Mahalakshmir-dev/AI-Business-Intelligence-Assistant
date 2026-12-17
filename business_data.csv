@@ -1,0 +1,12 @@
+
+date,customer_id,category,revenue,quantity
+2026-01-01,C1,Food,1200,2
+2026-01-02,C2,Electronics,2500,1
+2026-01-03,C3,Clothing,800,2
+2026-01-04,C4,Food,1500,3
+2026-01-05,C5,Electronics,3200,1
+2026-01-06,C6,Clothing,900,2
+2026-01-07,C7,Food,1800,4
+2026-01-08,C8,Electronics,4500,2
+2026-01-09,C9,Clothing,1100,1
+2026-01-10,C10,Food,2000,3

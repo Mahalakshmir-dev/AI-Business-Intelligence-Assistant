@@ -1,0 +1,46 @@
+
+AI BUSINESS INTELLIGENCE ASSISTANT
+PROJECT REPORT
+
+1. PROJECT DESCRIPTION
+
+The AI Business Intelligence Assistant is a Python-based application designed to analyze business data and generate useful business insights through an interactive dashboard.
+
+2. TECHNOLOGIES USED
+
+- Python
+- Pandas
+- NumPy
+- Plotly
+- Streamlit
+
+3. PROJECT FEATURES
+
+1. KPI Monitoring
+2. Business Data Analysis
+3. Revenue Trend Analysis
+4. Anomaly Detection
+5. Predictive Analytics
+6. Customer Segmentation
+7. Intelligent Business Recommendations
+8. Automated Business Reports
+9. CSV File Upload
+10. NLP-Based Sentiment Analysis
+
+4. NLP SENTIMENT ANALYSIS
+
+The NLP feature analyzes customer reviews and classifies them into three categories:
+
+- Positive
+- Negative
+- Neutral
+
+It uses word-based sentiment analysis to identify positive and negative words in customer feedback.
+
+5. APPLICATION
+
+The application helps businesses understand revenue performance, analyze customer data, identify unusual records, and make better business decisions.
+
+6. CONCLUSION
+
+The AI Business Intelligence Assistant combines data analysis, visualization, predictive techniques, and basic NLP sentiment analysis to support business decision-making.
